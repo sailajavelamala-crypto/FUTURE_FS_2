@@ -1,0 +1,26 @@
+[
+  {
+    "id": 1,
+    "name": "Rahul Kumar",
+    "email": "rahul@example.com",
+    "source": "Website Contact",
+    "status": "new",
+    "notes": "Interested in web services."
+  },
+  {
+    "id": 1779961159434,
+    "name": "sonali",
+    "email": "maddulasonali2005@gmail.com",
+    "source": "Social Media",
+    "status": "new",
+    "notes": "money"
+  },
+  {
+    "id": 1780032836506,
+    "name": "VELAMALA SAILAJA",
+    "email": "sailajavelamala@gmail.com",
+    "source": "Social Media",
+    "status": "contacted",
+    "notes": "NA"
+  }
+]
